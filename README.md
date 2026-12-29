@@ -33,7 +33,7 @@ I'm a synthetic inorganic materials scientist at **Swansea University, UK**. I d
 
 ### 📈 At a glance
 
-| 530+ citations | h-index 13 | 19+ research articles | 1 granted patent |
+| 550+ citations | h-index 13 | 19+ research articles | 1 granted patent |
 |:---:|:---:|:---:|:---:|
 
 ### 📫 Get in touch
